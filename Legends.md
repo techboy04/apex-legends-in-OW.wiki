@@ -27,7 +27,7 @@
 ### Configurable Options
 * **Dimensional Rift Generation** - Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 150)
 * **Dimensional Rift Ultimate Duration** - Control how long the player will be able to place the other end of the portal.
-* *Into the Void Cooldown** - The amount of time for the ability to be ready after being used. (Default: 25)
+* **Into the Void Cooldown** - The amount of time for the ability to be ready after being used. (Default: 25)
 ## Gibraltar
 ### Abilities
 * **Dome of Protection** - Place a 6 meter radius dome that protects everything inside of it.
@@ -38,8 +38,23 @@
 * **Dome of Protection Cooldown** - The amount of time for the ability to be ready after being used. (Default: 30)
 ## Lifeline
 ### Abilities
+* **D.O.C. Heal Drone** - Place a drone that heals everyone in a small radius
+* **Combat Revive** - Heal a dead player in a 3 meter radius
+* **Massive Heal** - Heal your entire team to full health while having a bright view making your vulnerable
+### Configurable Options
+* **Massive Heal Ultimate Generation** - Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 360)
+* **Combat Revive Cooldown** - The amount of time for the ability to be ready after being used. (Default: 10)
+* **D.O.C. Heal Drone Cooldown** - The amount of time for the ability to be ready after being used. (Default: 45)
+* **D.O.C. Duration** - How long the drone will be active in seconds. (Default: 20)
 ## Pathfinder
 ### Abilities
+* **Grappling Hook** - Fire a grappling hook to boost yourself.
+* **Insider Knowledge** _Not Implemented yet_
+* **Zipline Gun** - Fire a zipline to your crosshair to use from one end to another
+### Configurable Options
+* **Zipline Gun Ultimate Generation** Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 120)
+* **Zipline Gun Max Range** - The max range for the zipline to be made. (Default: 100)
+* **Grappling Hook Cooldown** - The amount of time for the ability to be ready after being used. (Default: 35)
 ## Mirage
 ### Abilities
 ## Octane
