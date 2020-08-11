@@ -6,13 +6,10 @@
 * Gibraltar - Roadhog
 * Lifeline - Soldier: 76
 * Pathfinder - Bastion
-*
-*
-*
-*
-*
-*
-*
-*
-*
-*
+* Mirage - 
+* Octane - 
+* Caustic - 
+* Wattson - 
+* Crypto - 
+* Revenant - 
+* Loba - 
