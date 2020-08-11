@@ -49,10 +49,10 @@
 ## Pathfinder
 ### Abilities
 * **Grappling Hook** - Fire a grappling hook to boost yourself.
-* **Insider Knowledge** _Not Implemented yet_
+* **Insider Knowledge** - _Not Implemented yet_
 * **Zipline Gun** - Fire a zipline to your crosshair to use from one end to another
 ### Configurable Options
-* **Zipline Gun Ultimate Generation** Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 120)
+* **Zipline Gun Ultimate Generation** - Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 120)
 * **Zipline Gun Max Range** - The max range for the zipline to be made. (Default: 100)
 * **Grappling Hook Cooldown** - The amount of time for the ability to be ready after being used. (Default: 35)
 ## Mirage
