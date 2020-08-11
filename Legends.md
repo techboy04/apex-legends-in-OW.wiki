@@ -26,10 +26,16 @@
 * **Dimensional Rift** - Place two portals for anyone to access. When used, itll place one portal, to place the other, just press your Primary Fire or wait until the ability time runs out.
 ### Configurable Options
 * **Dimensional Rift Generation** - Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 150)
-* **Dimensional Rift Duration** - Control the amount of seconds it will take for the ultimate to expire to forcibly place the last portal. (Default: 60)
-* **Into the Void Cooldown** - The amount of time for the ability to be ready after being used. (Default: 25)
+* **Dimensional Rift Ultimate Duration** - Control how long the player will be able to place the other end of the portal.
+* *Into the Void Cooldown** - The amount of time for the ability to be ready after being used. (Default: 25)
 ## Gibraltar
 ### Abilities
+* **Dome of Protection** - Place a 6 meter radius dome that protects everything inside of it.
+* **Gun Shield** - _Not implemented yet_
+* **Defensive Bombardment** - Where you are pointing, will mark a location where a damage field will continue to damage players the longer they are in it in a (meter) meter range.
+### Configurable Options
+* **Defensive Bombardment Ultimate Generation** - Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 180)
+* **Dome of Protection Cooldown** - The amount of time for the ability to be ready after being used. (Default: 30)
 ## Lifeline
 ### Abilities
 ## Pathfinder
