@@ -6,7 +6,7 @@
 * Gibraltar - Roadhog
 * Lifeline - Soldier: 76
 * Pathfinder - Bastion
-* Mirage - 
+* Mirage - McCree
 * Octane - 
 * Caustic - 
 * Wattson - 
