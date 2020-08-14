@@ -57,6 +57,13 @@
 * **Grappling Hook Cooldown** - The amount of time for the ability to be ready after being used. (Default: 35)
 ## Mirage
 ### Abilities
+* **Psyche Out** - Spawn in your Decoy that continues to run and if the player is crouching, will crouch.
+* **Now You See Me** - If you die, you are resurrected and is invulnerable for a certain amount of seconds.
+* **Self Swap** - Swap locations with your decoy and become invulnerable and have increased damage for a certain amount of time. After the duration is up, you will teleport back to where you were.
+### Configurable Options
+* **Zipline Gun Ultimate Generation** - Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 120)
+* **Zipline Gun Max Range** - The max range for the zipline to be made. (Default: 100)
+* **Grappling Hook Cooldown** - The amount of time for the ability to be ready after being used. (Default: 35)
 ## Octane
 ### Abilities
 ## Caustic
