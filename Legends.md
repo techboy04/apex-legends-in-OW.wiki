@@ -66,6 +66,14 @@
 * **Psyche Out Cooldown** - The amount of time for the ability to be ready after being used. (Default: 15)
 ## Octane
 ### Abilities
+* **Stim** - Gain a bit of speed for a few seconds, will cost some health.
+* **Swift Mend** - Regen a small bit of health over time.
+* **Low Grav** - Gives yourself low gravity for a specified amount of time.
+### Configurable Options
+* **Low Grav Generation** - Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 60)
+* **Stim Ability Cooldown** - Control the amount of seconds it takes for the ability to charge (Default: 2)
+* **Stim Ability Duration** - How long the Stim will be active (Default: 6)
+* **Swift Mend Heal Amount** - How much health to regen over time (Default: 1)
 ## Caustic
 ### Abilities
 ## Wattson
