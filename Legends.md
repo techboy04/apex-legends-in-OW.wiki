@@ -76,6 +76,16 @@
 * **Swift Mend Heal Amount** - How much health to regen over time (Default: 1)
 ## Caustic
 ### Abilities
+* **Nox Trap** - Place a poisonous trap that can be triggered by an enemy going close to it.
+* **Nox Resistant** - Cannot get damaged by any Caustic trap or ultimate. Your teammates are not affected by your own trap and ultimate.
+* **Gas Grenade** - Place a grenade at your position that releases a large poisonous gas that damages all enemies caught in it.
+### Configurable Options
+* **Gas Grenade Ultimate Generation** - Control how much time (in seconds) it takes to charge if using the custom ultimate generation (Default: 120)
+* **Gas Grenade Radius** - The effect radius of the grenade (Default: 8)
+* **Gas Grenade Damage Per Second** - How much damage the grenade will give enemies while its active (Default: 30)
+* **Nox Trap Cooldown** - Control the amount of seconds it takes for the ability to charge (Default: 25)
+* **Nox Trap Damage Per Second** - How much damage the trap will give enemies while its active. (Default: 12)
+* **Nox Trap Radius** - The trigger and effect radius for the trap. (Default: 5)
 ## Wattson
 ### Abilities
 ## Crypto
